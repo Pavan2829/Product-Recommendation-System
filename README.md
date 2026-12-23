@@ -246,6 +246,8 @@ B.Tech – Computer Science and Engineering (Data Science)
 
 GitHub: [Pavan2829](https://github.com/Pavan2829)
 
+🚀 **Live Demo:** [Open Product Recommendation System](https://appuct-recommendation-system-zqff7mgjp5pqb8f2stovfq.streamlit.app/)
+
 ---
 
 If you find this project useful, feel free to explore the repository and its implementation.
